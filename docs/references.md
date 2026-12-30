@@ -1,0 +1,26 @@
+# Source reading list (accessed/selected December 2026)
+
+- NIST, SP 800-82 Rev. 3, *Guide to Operational Technology Security*, final (2023): https://csrc.nist.gov/pubs/sp/800/82/r3/final — safety, availability, architecture and countermeasures. Rev. 4 is identified as a draft on the publication page.
+- MITRE ATT&CK for ICS: https://attack.mitre.org/matrices/ics/ — classification, only with supporting evidence.
+- Modbus Organization, Application Protocol Specification v1.1b3, sections 4.3 and 6.4: https://www.modbus.org/file/secure/modbusprotocolspecification.pdf — read-only input registers and FC04 request/response.
+- PyModbus: https://github.com/pymodbus-dev/pymodbus — production-quality open-source reference for learning, not used by this minimal lab.
+- Wireshark: https://www.wireshark.org/docs/ — packet decoding.
+- NIST SP 800-207: https://csrc.nist.gov/pubs/sp/800/207/final — explicit authorization and least privilege.
+- DOE C2M2: https://www.energy.gov/ceser/cybersecurity-capability-maturity-model-c2m2 — energy business risk.
+- ISA/IEC 62443 overview: https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards — zones/conduits; no certification claimed.
+- Ku, Storer & Georgakis (1995), Dynamic PCA for process disturbance detection: https://doi.org/10.1016/0169-7439(95)00076-3 — lag augmentation.
+- On the structure of dynamic principal component analysis (2017): https://doi.org/10.1016/j.chemolab.2017.05.016 — lag/component selection.
+- scikit-learn PCA: https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html and StandardScaler: https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html — reconstruction and training-only scaling.
+- CISA joint OT asset inventory guidance: https://www.cisa.gov/sites/default/files/2025-08/joint-guide-foundations-for-OT-cybersecurity-asset-inventory-guidance_508c.pdf — asset taxonomy and documentation.
+- Zeek: https://github.com/zeek/zeek — future passive monitoring.
+- AP metric: https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html — ranking performance.
+- HAI dataset: https://github.com/icsdataset/hai — release details, normal/test partitions, licensing, external data.
+- CISA KEV: https://www.cisa.gov/known-exploited-vulnerabilities-catalog — known exploitation status, not product applicability.
+- CISA ICS advisories: https://www.cisa.gov/news-events/ics-advisories — validate affected versions.
+- NIST AI RMF: https://www.nist.gov/itl/ai-risk-management-framework — AI accountability, evaluation.
+- Ollama documentation: https://docs.ollama.com/ — optional local structured output.
+- uv: https://docs.astral.sh/uv/concepts/projects/sync/ — lock and sync.
+- FastAPI: https://fastapi.tiangolo.com/ — API and test client.
+- Docker Compose networking: https://docs.docker.com/compose/how-tos/networking — deployment and isolation.
+- NIST SSDF: https://csrc.nist.gov/pubs/sp/800/218/final — secure software engineering.
+- Trivy: https://trivy.dev/ and Gitleaks: https://github.com/gitleaks/gitleaks — review findings and validate tool versions.

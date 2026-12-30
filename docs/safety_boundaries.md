@@ -1,0 +1,3 @@
+# Safety and security boundaries
+
+Authorized isolated synthetic lab only. Use fixed localhost endpoints and do not modify the server/collector to address real industrial equipment. No scanning or writing to production devices. No physical operations are controlled by this code. The minimal protocol implementation is instructional, not a production PLC stack. AI receives only synthetic evidence and can produce unverified interpretations; no controller tools are exposed. An unavailable model leaves deterministic findings available. The API is local and unauthenticated: do not expose it publicly. Docker does not constitute industrial segmentation certification. Do not publish credentials, private captures, personal data or third-party raw datasets without permission.

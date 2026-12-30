@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+datasets/raw/
+datasets/*.csv
+*.pcap
+*.pcapng
+*.key
+*.pem
+reports/private/
+*.log

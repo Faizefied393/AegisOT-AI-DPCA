@@ -1,0 +1,9 @@
+assets:
+  - id: plc-01
+    zone: control
+    criticality: 5
+  - id: collector-01
+    zone: monitoring
+    criticality: 3
+relationships:
+  - [plc-01, collector-01]
