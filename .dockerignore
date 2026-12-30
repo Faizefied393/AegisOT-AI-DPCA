@@ -1,0 +1,11 @@
+.git
+.venv
+.env
+datasets
+reports/private
+*.pcap
+*.pcapng
+*.key
+*.pem
+__pycache__
+.ruff_cache

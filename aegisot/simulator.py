@@ -1,29 +1,57 @@
-"""Synthetic one-tank process; no physical equipment connection."""
+"""One-second, synthetic, single-tank process; no physical control."""
+
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 
-def generate(samples=3600, seed=42, fault=False):
-    if samples < 4:
-        raise ValueError("At least four samples required")
+def generate(
+    samples=3600, seed=42, fault=False, *, offset=25.0, noise=0.5, scenario=None, period=600
+):
+    """Integrate inflow/outflow; label synthetic measurement faults, not attacks."""
+    if samples < 4 or period < 1 or noise < 0 or (not np.isfinite([noise, offset]).all()):
+        raise ValueError("Invalid simulation parameters")
+    scenario = scenario or ("offset" if fault else "normal")
+    if scenario not in {"normal", "offset", "drift", "flow_fault"}:
+        raise ValueError("Unknown scenario")
     rng = np.random.default_rng(seed)
-    volume = 500.0
-    rows = []
+    volume, rows = (500.0, [])
     for t in range(samples):
-        inflow = 20.0 if (t // 600) % 2 == 0 else 35.0
+        mode = "low" if t // period % 2 == 0 else "high"
+        inflow = 20.0 if mode == "low" else 35.0
         outflow = float(np.clip(25 + (volume - 500) * 0.1, 0, 60))
         volume += (inflow - outflow) / 60
-        label = int(fault and samples // 2 <= t < 3 * samples // 4)
-        rows.append(dict(timestamp=t, volume_l=volume + rng.normal(0, 0.5) + 25 * label,
-                         inflow_lpm=inflow + rng.normal(0, 0.1),
-                         outflow_lpm=outflow + rng.normal(0, 0.1), label=label))
+        active = scenario != "normal" and samples // 2 <= t < 3 * samples // 4
+        v = volume + rng.normal(0, noise)
+        qin = inflow + rng.normal(0, 0.1)
+        qout = outflow + rng.normal(0, 0.1)
+        if active:
+            if scenario == "offset":
+                v += offset
+            elif scenario == "drift":
+                v += offset * (t - samples // 2 + 1) / (samples // 4)
+            elif scenario == "flow_fault":
+                qin += offset / 5
+        rows.append(
+            {
+                "timestamp": t,
+                "mode": mode,
+                "volume_l": v,
+                "inflow_lpm": qin,
+                "outflow_lpm": qout,
+                "label": int(active),
+            }
+        )
     return pd.DataFrame(rows)
 
 
-if __name__ == "__main__":
+def main():
     Path("datasets").mkdir(exist_ok=True)
-    generate().to_csv("datasets/normal.csv", index=False)
+    generate(seed=42).to_csv("datasets/normal.csv", index=False)
     generate(seed=100, fault=True).to_csv("datasets/evaluation.csv", index=False)
-    print("Synthetic telemetry generated")
+    print("Generated 3,600 normal and 3,600 evaluation observations.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,3 @@
+allowed:
+  - {source: collector-01, destination: plc-01, protocol: modbus, operation: read}
+  - {source: analyst-01, destination: collector-01, protocol: telemetry, operation: read}

@@ -1,9 +1,9 @@
 assets:
-  - id: plc-01
-    zone: control
-    criticality: 5
-  - id: collector-01
-    zone: monitoring
-    criticality: 3
+  - {id: sensor-01, type: sensor, zone: process, criticality: 4}
+  - {id: plc-01, type: simulated_controller, zone: control, criticality: 5}
+  - {id: collector-01, type: telemetry_collector, zone: monitoring, criticality: 3}
+  - {id: analyst-01, type: analyst_application, zone: enterprise, criticality: 2}
 relationships:
+  - [sensor-01, plc-01]
   - [plc-01, collector-01]
+  - [collector-01, analyst-01]

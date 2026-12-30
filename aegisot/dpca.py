@@ -1,15 +1,23 @@
 """Dynamic PCA (lagged PCA) for causal, normal-only process monitoring."""
+
 import numpy as np
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 
 
 def lag_matrix(data, lags):
-    """Rows contain the present observation and lags 1..lags; no future data."""
-    # TODO: validate input, then concatenate the present row and past rows.
-    # See the one-day walkthrough for the expected alignment and test.
-    raise NotImplementedError("Implement lag_matrix in the detection phase")
+    x = np.asarray(data, dtype=float)
 
+    if type(lags) is not int or lags < 1:
+        raise ValueError("lags must be a positive integer")
+
+    if x.ndim != 2 or x.shape[1] == 0 or len(x) <= lags or not np.isfinite(x).all():
+        raise ValueError("Invalid telemetry or insufficient history")
+
+    return np.concatenate(
+        [x[lags - j : len(x) - j] for j in range(lags + 1)],
+        axis=1,
+    )
 
 
 class LaggedPCA:

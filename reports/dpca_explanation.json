@@ -1,0 +1,12 @@
+{
+  "source": "synthetic",
+  "model": "dynamic_pca",
+  "timestamp_s": 2402,
+  "spe": 3.2509246800271203,
+  "contributions": {
+    "inflow_lpm": 1.2794552761360172,
+    "outflow_lpm": 0.9899463145921039,
+    "volume_l": 0.9815230892989988
+  },
+  "interpretation": "Large reconstruction errors identify measurement disagreement, not an attack or verified root cause."
+}

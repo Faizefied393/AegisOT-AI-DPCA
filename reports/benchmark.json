@@ -1,0 +1,813 @@
+{
+  "window_s": 60,
+  "dpca_lags": 3,
+  "dpca_components": 3,
+  "thresholds": {
+    "physics": 1.0,
+    "statistics": 1.0,
+    "dynamic_pca": 1.0,
+    "hybrid": 0.7776958079275441
+  },
+  "train_seed": 42,
+  "validation_seed": 43,
+  "scenarios": {
+    "offset_25L": {
+      "mean_f1": {
+        "physics": 0.12563706267741162,
+        "statistics": 0.59468866100868,
+        "dynamic_pca": 0.9809312858199926,
+        "hybrid": 0.9528872584712987
+      },
+      "runs": [
+        {
+          "seed": 100,
+          "methods": {
+            "physics": {
+              "precision": 0.40625,
+              "recall": 0.07222222222222222,
+              "f1": 0.12264150943396226,
+              "average_precision": 0.29222535651505194,
+              "false_positive_samples": 95,
+              "false_alert_runs_per_normal_hour": 49.09090909090909,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.9145496535796767,
+              "recall": 0.44,
+              "f1": 0.5941485371342836,
+              "average_precision": 0.7133094890334826,
+              "false_positive_samples": 37,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": 337
+            },
+            "dynamic_pca": {
+              "precision": 0.9574468085106383,
+              "recall": 1.0,
+              "f1": 0.9782608695652174,
+              "average_precision": 0.9997888834614036,
+              "false_positive_samples": 40,
+              "false_alert_runs_per_normal_hour": 24.545454545454547,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9063444108761329,
+              "recall": 1.0,
+              "f1": 0.9508716323296355,
+              "average_precision": 0.9972562313523903,
+              "false_positive_samples": 93,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 101,
+          "methods": {
+            "physics": {
+              "precision": 0.43790849673202614,
+              "recall": 0.07444444444444444,
+              "f1": 0.12725546058879392,
+              "average_precision": 0.289446559236591,
+              "false_positive_samples": 86,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.9211136890951276,
+              "recall": 0.4411111111111111,
+              "f1": 0.5965439519158527,
+              "average_precision": 0.7139562709198669,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 16.363636363636363,
+              "detection_delay_s": 333
+            },
+            "dynamic_pca": {
+              "precision": 0.9625668449197861,
+              "recall": 1.0,
+              "f1": 0.9809264305177112,
+              "average_precision": 0.9996627540422239,
+              "false_positive_samples": 35,
+              "false_alert_runs_per_normal_hour": 20.454545454545457,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9118541033434651,
+              "recall": 1.0,
+              "f1": 0.9538950715421304,
+              "average_precision": 0.9970130163568852,
+              "false_positive_samples": 87,
+              "false_alert_runs_per_normal_hour": 28.636363636363637,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 102,
+          "methods": {
+            "physics": {
+              "precision": 0.432258064516129,
+              "recall": 0.07444444444444444,
+              "f1": 0.12701421800947868,
+              "average_precision": 0.28350120704162796,
+              "false_positive_samples": 88,
+              "false_alert_runs_per_normal_hour": 39.54545454545455,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.9205607476635514,
+              "recall": 0.43777777777777777,
+              "f1": 0.5933734939759037,
+              "average_precision": 0.7131169643223906,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": 342
+            },
+            "dynamic_pca": {
+              "precision": 0.967741935483871,
+              "recall": 1.0,
+              "f1": 0.9836065573770492,
+              "average_precision": 0.999931367559281,
+              "false_positive_samples": 30,
+              "false_alert_runs_per_normal_hour": 19.090909090909093,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9118541033434651,
+              "recall": 1.0,
+              "f1": 0.9538950715421304,
+              "average_precision": 0.9975805341484674,
+              "false_positive_samples": 87,
+              "false_alert_runs_per_normal_hour": 30.000000000000004,
+              "detection_delay_s": 0
+            }
+          }
+        }
+      ]
+    },
+    "offset_5L": {
+      "mean_f1": {
+        "physics": 0.12563706267741162,
+        "statistics": 0.09246169475666983,
+        "dynamic_pca": 0.9809312858199926,
+        "hybrid": 0.9528872584712987
+      },
+      "runs": [
+        {
+          "seed": 100,
+          "methods": {
+            "physics": {
+              "precision": 0.40625,
+              "recall": 0.07222222222222222,
+              "f1": 0.12264150943396226,
+              "average_precision": 0.29222535651505194,
+              "false_positive_samples": 95,
+              "false_alert_runs_per_normal_hour": 49.09090909090909,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.5647058823529412,
+              "recall": 0.05333333333333334,
+              "f1": 0.09746192893401015,
+              "average_precision": 0.3277752857964202,
+              "false_positive_samples": 37,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": 562
+            },
+            "dynamic_pca": {
+              "precision": 0.9574468085106383,
+              "recall": 1.0,
+              "f1": 0.9782608695652174,
+              "average_precision": 0.9565760046559443,
+              "false_positive_samples": 40,
+              "false_alert_runs_per_normal_hour": 24.545454545454547,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9063444108761329,
+              "recall": 1.0,
+              "f1": 0.9508716323296355,
+              "average_precision": 0.9441898859157997,
+              "false_positive_samples": 93,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 101,
+          "methods": {
+            "physics": {
+              "precision": 0.43790849673202614,
+              "recall": 0.07444444444444444,
+              "f1": 0.12725546058879392,
+              "average_precision": 0.289446559236591,
+              "false_positive_samples": 86,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.5466666666666666,
+              "recall": 0.04555555555555556,
+              "f1": 0.0841025641025641,
+              "average_precision": 0.32053721367627314,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 16.363636363636363,
+              "detection_delay_s": 566
+            },
+            "dynamic_pca": {
+              "precision": 0.9625668449197861,
+              "recall": 1.0,
+              "f1": 0.9809264305177112,
+              "average_precision": 0.9563519029508082,
+              "false_positive_samples": 35,
+              "false_alert_runs_per_normal_hour": 20.454545454545457,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9118541033434651,
+              "recall": 1.0,
+              "f1": 0.9538950715421304,
+              "average_precision": 0.9439047664829181,
+              "false_positive_samples": 87,
+              "false_alert_runs_per_normal_hour": 28.636363636363637,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 102,
+          "methods": {
+            "physics": {
+              "precision": 0.432258064516129,
+              "recall": 0.07444444444444444,
+              "f1": 0.12701421800947868,
+              "average_precision": 0.28350120704162796,
+              "false_positive_samples": 88,
+              "false_alert_runs_per_normal_hour": 39.54545454545455,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.5802469135802469,
+              "recall": 0.052222222222222225,
+              "f1": 0.09582059123343527,
+              "average_precision": 0.3263846698832339,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": 557
+            },
+            "dynamic_pca": {
+              "precision": 0.967741935483871,
+              "recall": 1.0,
+              "f1": 0.9836065573770492,
+              "average_precision": 0.9566731754261586,
+              "false_positive_samples": 30,
+              "false_alert_runs_per_normal_hour": 19.090909090909093,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9118541033434651,
+              "recall": 1.0,
+              "f1": 0.9538950715421304,
+              "average_precision": 0.946310518153605,
+              "false_positive_samples": 87,
+              "false_alert_runs_per_normal_hour": 30.000000000000004,
+              "detection_delay_s": 0
+            }
+          }
+        }
+      ]
+    },
+    "drift": {
+      "mean_f1": {
+        "physics": 0.5437639654724444,
+        "statistics": 0.39576556311266425,
+        "dynamic_pca": 0.9358898875272468,
+        "hybrid": 0.9079808266221937
+      },
+      "runs": [
+        {
+          "seed": 100,
+          "methods": {
+            "physics": {
+              "precision": 0.8,
+              "recall": 0.4222222222222222,
+              "f1": 0.5527272727272727,
+              "average_precision": 0.6496455681186925,
+              "false_positive_samples": 95,
+              "false_alert_runs_per_normal_hour": 49.09090909090909,
+              "detection_delay_s": 12
+            },
+            "statistics": {
+              "precision": 0.8614232209737828,
+              "recall": 0.25555555555555554,
+              "f1": 0.39417309340188517,
+              "average_precision": 0.5584815653357549,
+              "false_positive_samples": 37,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": 462
+            },
+            "dynamic_pca": {
+              "precision": 0.9533799533799534,
+              "recall": 0.9088888888888889,
+              "f1": 0.9306029579067122,
+              "average_precision": 0.9470622105797185,
+              "false_positive_samples": 40,
+              "false_alert_runs_per_normal_hour": 24.545454545454547,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.8982494529540481,
+              "recall": 0.9122222222222223,
+              "f1": 0.9051819184123484,
+              "average_precision": 0.9241907155827563,
+              "false_positive_samples": 93,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 101,
+          "methods": {
+            "physics": {
+              "precision": 0.8142548596112311,
+              "recall": 0.41888888888888887,
+              "f1": 0.5531914893617021,
+              "average_precision": 0.64964493796639,
+              "false_positive_samples": 86,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 21
+            },
+            "statistics": {
+              "precision": 0.8726591760299626,
+              "recall": 0.2588888888888889,
+              "f1": 0.39931448157669236,
+              "average_precision": 0.5602435949439778,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 16.363636363636363,
+              "detection_delay_s": 463
+            },
+            "dynamic_pca": {
+              "precision": 0.9593023255813954,
+              "recall": 0.9166666666666666,
+              "f1": 0.9375,
+              "average_precision": 0.9510807976720294,
+              "false_positive_samples": 35,
+              "false_alert_runs_per_normal_hour": 20.454545454545457,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9050218340611353,
+              "recall": 0.9211111111111111,
+              "f1": 0.9129955947136564,
+              "average_precision": 0.9239831769605814,
+              "false_positive_samples": 87,
+              "false_alert_runs_per_normal_hour": 28.636363636363637,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 102,
+          "methods": {
+            "physics": {
+              "precision": 0.8,
+              "recall": 0.39111111111111113,
+              "f1": 0.5253731343283582,
+              "average_precision": 0.6603221606973224,
+              "false_positive_samples": 88,
+              "false_alert_runs_per_normal_hour": 39.54545454545455,
+              "detection_delay_s": 10
+            },
+            "statistics": {
+              "precision": 0.870722433460076,
+              "recall": 0.2544444444444444,
+              "f1": 0.3938091143594153,
+              "average_precision": 0.5585688448727184,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": 467
+            },
+            "dynamic_pca": {
+              "precision": 0.9648711943793911,
+              "recall": 0.9155555555555556,
+              "f1": 0.9395667046750285,
+              "average_precision": 0.9498720404306191,
+              "false_positive_samples": 30,
+              "false_alert_runs_per_normal_hour": 19.090909090909093,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9037610619469026,
+              "recall": 0.9077777777777778,
+              "f1": 0.9057649667405765,
+              "average_precision": 0.9271123548979728,
+              "false_positive_samples": 87,
+              "false_alert_runs_per_normal_hour": 30.000000000000004,
+              "detection_delay_s": 0
+            }
+          }
+        }
+      ]
+    },
+    "flow_sensor_fault": {
+      "mean_f1": {
+        "physics": 0.9514030295272847,
+        "statistics": 0.0,
+        "dynamic_pca": 0.040488055792276635,
+        "hybrid": 0.9574032387365113
+      },
+      "runs": [
+        {
+          "seed": 100,
+          "methods": {
+            "physics": {
+              "precision": 0.9229957805907173,
+              "recall": 0.9722222222222222,
+              "f1": 0.946969696969697,
+              "average_precision": 0.9795188982488899,
+              "false_positive_samples": 73,
+              "false_alert_runs_per_normal_hour": 54.54545454545455,
+              "detection_delay_s": 20
+            },
+            "statistics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "average_precision": 0.46319545896295117,
+              "false_positive_samples": 37,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": null
+            },
+            "dynamic_pca": {
+              "precision": 0.3442622950819672,
+              "recall": 0.023333333333333334,
+              "f1": 0.043704474505723206,
+              "average_precision": 0.2778725341198002,
+              "false_positive_samples": 40,
+              "false_alert_runs_per_normal_hour": 24.545454545454547,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.935244161358811,
+              "recall": 0.9788888888888889,
+              "f1": 0.9565689467969598,
+              "average_precision": 0.935923131127306,
+              "false_positive_samples": 61,
+              "false_alert_runs_per_normal_hour": 42.27272727272727,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 101,
+          "methods": {
+            "physics": {
+              "precision": 0.9309978768577495,
+              "recall": 0.9744444444444444,
+              "f1": 0.9522258414766558,
+              "average_precision": 0.9824489289349021,
+              "false_positive_samples": 65,
+              "false_alert_runs_per_normal_hour": 40.909090909090914,
+              "detection_delay_s": 10
+            },
+            "statistics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "average_precision": 0.46358270181072486,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 16.363636363636363,
+              "detection_delay_s": null
+            },
+            "dynamic_pca": {
+              "precision": 0.375,
+              "recall": 0.023333333333333334,
+              "f1": 0.043933054393305436,
+              "average_precision": 0.2924951596936315,
+              "false_positive_samples": 35,
+              "false_alert_runs_per_normal_hour": 20.454545454545457,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9389721627408993,
+              "recall": 0.9744444444444444,
+              "f1": 0.9563794983642312,
+              "average_precision": 0.9357828682651685,
+              "false_positive_samples": 57,
+              "false_alert_runs_per_normal_hour": 32.72727272727273,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 102,
+          "methods": {
+            "physics": {
+              "precision": 0.9322751322751323,
+              "recall": 0.9788888888888889,
+              "f1": 0.9550135501355014,
+              "average_precision": 0.9833364766635245,
+              "false_positive_samples": 64,
+              "false_alert_runs_per_normal_hour": 43.63636363636364,
+              "detection_delay_s": 8
+            },
+            "statistics": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "average_precision": 0.4598742925693737,
+              "false_positive_samples": 34,
+              "false_alert_runs_per_normal_hour": 17.72727272727273,
+              "detection_delay_s": null
+            },
+            "dynamic_pca": {
+              "precision": 0.34782608695652173,
+              "recall": 0.017777777777777778,
+              "f1": 0.03382663847780127,
+              "average_precision": 0.2649723523431345,
+              "false_positive_samples": 30,
+              "false_alert_runs_per_normal_hour": 19.090909090909093,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9383634431455898,
+              "recall": 0.9811111111111112,
+              "f1": 0.9592612710483432,
+              "average_precision": 0.9388727999413118,
+              "false_positive_samples": 58,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 0
+            }
+          }
+        }
+      ]
+    },
+    "higher_noise": {
+      "mean_f1": {
+        "physics": 0.3277511679297828,
+        "statistics": 0.5890930068164887,
+        "dynamic_pca": 0.6763132470008223,
+        "hybrid": 0.5829396877003031
+      },
+      "runs": [
+        {
+          "seed": 100,
+          "methods": {
+            "physics": {
+              "precision": 0.27209944751381215,
+              "recall": 0.43777777777777777,
+              "f1": 0.33560477001703576,
+              "average_precision": 0.29204700060906685,
+              "false_positive_samples": 1054,
+              "false_alert_runs_per_normal_hour": 853.6363636363637,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.8946188340807175,
+              "recall": 0.44333333333333336,
+              "f1": 0.5928677563150074,
+              "average_precision": 0.7095450845805742,
+              "false_positive_samples": 47,
+              "false_alert_runs_per_normal_hour": 27.272727272727273,
+              "detection_delay_s": 328
+            },
+            "dynamic_pca": {
+              "precision": 0.5119453924914675,
+              "recall": 1.0,
+              "f1": 0.6772009029345373,
+              "average_precision": 0.9987507444445262,
+              "false_positive_samples": 858,
+              "false_alert_runs_per_normal_hour": 361.3636363636364,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.41189931350114417,
+              "recall": 1.0,
+              "f1": 0.5834683954619124,
+              "average_precision": 0.9961549346745346,
+              "false_positive_samples": 1285,
+              "false_alert_runs_per_normal_hour": 710.4545454545455,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 101,
+          "methods": {
+            "physics": {
+              "precision": 0.26603646185010127,
+              "recall": 0.43777777777777777,
+              "f1": 0.33095338093238136,
+              "average_precision": 0.2894239056711447,
+              "false_positive_samples": 1087,
+              "false_alert_runs_per_normal_hour": 874.0909090909091,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.8948545861297539,
+              "recall": 0.4444444444444444,
+              "f1": 0.5939123979213066,
+              "average_precision": 0.7093430273461186,
+              "false_positive_samples": 47,
+              "false_alert_runs_per_normal_hour": 23.181818181818183,
+              "detection_delay_s": 327
+            },
+            "dynamic_pca": {
+              "precision": 0.5027932960893855,
+              "recall": 1.0,
+              "f1": 0.6691449814126395,
+              "average_precision": 0.9995182627731386,
+              "false_positive_samples": 890,
+              "false_alert_runs_per_normal_hour": 338.1818181818182,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.40540540540540543,
+              "recall": 1.0,
+              "f1": 0.5769230769230769,
+              "average_precision": 0.9973669742491714,
+              "false_positive_samples": 1320,
+              "false_alert_runs_per_normal_hour": 729.5454545454546,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 102,
+          "methods": {
+            "physics": {
+              "precision": 0.25842696629213485,
+              "recall": 0.4088888888888889,
+              "f1": 0.31669535283993117,
+              "average_precision": 0.2829717408723819,
+              "false_positive_samples": 1056,
+              "false_alert_runs_per_normal_hour": 863.1818181818182,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 0.9078014184397163,
+              "recall": 0.4266666666666667,
+              "f1": 0.5804988662131519,
+              "average_precision": 0.7077211418438296,
+              "false_positive_samples": 39,
+              "false_alert_runs_per_normal_hour": 27.272727272727273,
+              "detection_delay_s": 342
+            },
+            "dynamic_pca": {
+              "precision": 0.5181347150259067,
+              "recall": 1.0,
+              "f1": 0.6825938566552902,
+              "average_precision": 0.9997509837797678,
+              "false_positive_samples": 837,
+              "false_alert_runs_per_normal_hour": 350.4545454545455,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.41685965724872626,
+              "recall": 1.0,
+              "f1": 0.5884275907159202,
+              "average_precision": 0.9980756704573165,
+              "false_positive_samples": 1259,
+              "false_alert_runs_per_normal_hour": 714.5454545454546,
+              "detection_delay_s": 0
+            }
+          }
+        }
+      ]
+    },
+    "different_regime": {
+      "mean_f1": {
+        "physics": 0.12563706267741162,
+        "statistics": 0.4260985165715459,
+        "dynamic_pca": 0.9798667954447691,
+        "hybrid": 0.9566004402042029
+      },
+      "runs": [
+        {
+          "seed": 100,
+          "methods": {
+            "physics": {
+              "precision": 0.40625,
+              "recall": 0.07222222222222222,
+              "f1": 0.12264150943396226,
+              "average_precision": 0.29222535651505194,
+              "false_positive_samples": 95,
+              "false_alert_runs_per_normal_hour": 49.09090909090909,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 1.0,
+              "recall": 0.27555555555555555,
+              "f1": 0.43205574912891986,
+              "average_precision": 0.6541167717319235,
+              "false_positive_samples": 0,
+              "false_alert_runs_per_normal_hour": 0.0,
+              "detection_delay_s": 0
+            },
+            "dynamic_pca": {
+              "precision": 0.9544008483563097,
+              "recall": 1.0,
+              "f1": 0.9766684753119913,
+              "average_precision": 0.9861008292695116,
+              "false_positive_samples": 43,
+              "false_alert_runs_per_normal_hour": 25.90909090909091,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9137055837563451,
+              "recall": 1.0,
+              "f1": 0.9549071618037135,
+              "average_precision": 0.9836668567752416,
+              "false_positive_samples": 85,
+              "false_alert_runs_per_normal_hour": 24.545454545454547,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 101,
+          "methods": {
+            "physics": {
+              "precision": 0.43790849673202614,
+              "recall": 0.07444444444444444,
+              "f1": 0.12725546058879392,
+              "average_precision": 0.289446559236591,
+              "false_positive_samples": 86,
+              "false_alert_runs_per_normal_hour": 36.81818181818182,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 1.0,
+              "recall": 0.26555555555555554,
+              "f1": 0.4196663740122915,
+              "average_precision": 0.6542676558735315,
+              "false_positive_samples": 0,
+              "false_alert_runs_per_normal_hour": 0.0,
+              "detection_delay_s": 0
+            },
+            "dynamic_pca": {
+              "precision": 0.9594882729211087,
+              "recall": 1.0,
+              "f1": 0.9793253536452666,
+              "average_precision": 0.9864982448244659,
+              "false_positive_samples": 38,
+              "false_alert_runs_per_normal_hour": 23.181818181818183,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9193054136874361,
+              "recall": 1.0,
+              "f1": 0.9579563597658329,
+              "average_precision": 0.9828367732784914,
+              "false_positive_samples": 79,
+              "false_alert_runs_per_normal_hour": 16.363636363636363,
+              "detection_delay_s": 0
+            }
+          }
+        },
+        {
+          "seed": 102,
+          "methods": {
+            "physics": {
+              "precision": 0.432258064516129,
+              "recall": 0.07444444444444444,
+              "f1": 0.12701421800947868,
+              "average_precision": 0.28350120704162796,
+              "false_positive_samples": 88,
+              "false_alert_runs_per_normal_hour": 39.54545454545455,
+              "detection_delay_s": 0
+            },
+            "statistics": {
+              "precision": 1.0,
+              "recall": 0.27111111111111114,
+              "f1": 0.42657342657342656,
+              "average_precision": 0.649707183700832,
+              "false_positive_samples": 0,
+              "false_alert_runs_per_normal_hour": 0.0,
+              "detection_delay_s": 0
+            },
+            "dynamic_pca": {
+              "precision": 0.967741935483871,
+              "recall": 1.0,
+              "f1": 0.9836065573770492,
+              "average_precision": 0.9893926539530763,
+              "false_positive_samples": 30,
+              "false_alert_runs_per_normal_hour": 19.090909090909093,
+              "detection_delay_s": 0
+            },
+            "hybrid": {
+              "precision": 0.9174311926605505,
+              "recall": 1.0,
+              "f1": 0.9569377990430622,
+              "average_precision": 0.9841985940104102,
+              "false_positive_samples": 81,
+              "false_alert_runs_per_normal_hour": 19.090909090909093,
+              "detection_delay_s": 0
+            }
+          }
+        }
+      ]
+    }
+  }
+}
